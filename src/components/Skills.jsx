@@ -23,9 +23,21 @@ import {
 const Skills = () => {
   const skills = [
     {
-      name: "Java",
+      name: "Node JS",
       icon: <FaJava />,
       percentage: 90,
+      color: "bg-blue-500",
+    },
+    {
+      name: "Express JS",
+      icon: <FaJava />,
+      percentage: 90,
+      color: "bg-gray-300",
+    },
+    {
+      name: "Java",
+      icon: <FaJava />,
+      percentage: 80,
       color: "bg-red-500",
     },
     {
@@ -33,6 +45,12 @@ const Skills = () => {
       icon: <SiSpringboot />,
       percentage: 85,
       color: "bg-green-500",
+    },
+    {
+      name: "Docker",
+      icon: <SiSpringsecurity />,
+      percentage: 80,
+      color: "bg-yellow-400",
     },
     {
       name: "Spring Security",

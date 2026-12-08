@@ -57,7 +57,6 @@ const Hero = () => {
           w-full
         "
       >
-
         {/* =====================================================
                             HERO SECTION
         ====================================================== */}
@@ -74,13 +73,11 @@ const Hero = () => {
             py-16
           "
         >
-
           {/* =====================================================
                             LEFT SIDE
           ====================================================== */}
 
           <div>
-
             {/* Greeting */}
 
             <p
@@ -107,7 +104,6 @@ const Hero = () => {
                 leading-tight
               "
             >
-
               {/* Manish */}
 
               {"Manish".split("").map((letter, index) => (
@@ -149,7 +145,6 @@ const Hero = () => {
                   {letter}
                 </span>
               ))}
-
             </h1>
 
             {/* Description */}
@@ -164,9 +159,12 @@ const Hero = () => {
                 max-w-2xl
               "
             >
-              Full Stack Developer and MCA graduate passionate about
-              creating responsive, modern and user-friendly web
-              applications using Java, Spring Boot, React and MySQL.
+              Full Stack Developer and MCA graduate with hands-on experience
+              building responsive, scalable, and user-friendly web applications.
+              Skilled in Java, Spring Boot, React.js, Node.js, Express.js,
+              MongoDB, and MySQL, with a strong understanding of REST APIs,
+              authentication, authorization, and database management. Passionate
+              about developing efficient and real-world software solutions.
             </p>
 
             {/* =================================================
@@ -181,7 +179,6 @@ const Hero = () => {
                 mt-8
               "
             >
-
               {/* Hire Me */}
 
               <button
@@ -210,7 +207,7 @@ const Hero = () => {
               {/* Download CV */}
 
               <a
-                href="resume.pdf"
+                href="Manish_-Yadav.pdf"
                 download
                 className="
                   px-9
@@ -235,7 +232,6 @@ const Hero = () => {
               >
                 Download CV
               </a>
-
             </div>
 
             {/* =================================================
@@ -249,7 +245,6 @@ const Hero = () => {
                 mt-12
               "
             >
-
               {/* LinkedIn */}
 
               <a
@@ -365,9 +360,7 @@ const Hero = () => {
               >
                 <FaInstagram size={20} />
               </a>
-
             </div>
-
           </div>
 
           {/* =====================================================
@@ -382,7 +375,6 @@ const Hero = () => {
               items-center
             "
           >
-
             {/* Floating Image */}
 
             <div
@@ -417,7 +409,6 @@ const Hero = () => {
                 duration-300
               "
             >
-
               <img
                 src="/image.png"
                 alt="Manish Yadav"
@@ -428,11 +419,8 @@ const Hero = () => {
                   rounded-full
                 "
               />
-
             </div>
-
           </div>
-
         </div>
 
         {/* =====================================================
@@ -440,7 +428,6 @@ const Hero = () => {
         ====================================================== */}
 
         <div className="pb-16">
-
           <div
             className="
               grid
@@ -453,9 +440,7 @@ const Hero = () => {
               rounded-3xl
             "
           >
-
             {stats.map((stat, index) => {
-
               const isActive = activeStat === index;
 
               return (
@@ -500,21 +485,12 @@ const Hero = () => {
                         `
                     }
 
-                    ${
-                      index === 0
-                        ? "lg:rounded-l-3xl"
-                        : ""
-                    }
+                    ${index === 0 ? "lg:rounded-l-3xl" : ""}
+
+                    ${index === stats.length - 1 ? "lg:rounded-r-3xl" : ""}
 
                     ${
-                      index === stats.length - 1
-                        ? "lg:rounded-r-3xl"
-                        : ""
-                    }
-
-                    ${
-                      index !== 0 &&
-                      index !== stats.length - 1
+                      index !== 0 && index !== stats.length - 1
                         ? "lg:rounded-none"
                         : ""
                     }
@@ -522,7 +498,6 @@ const Hero = () => {
                     sm:rounded-none
                   `}
                 >
-
                   {/* STAT NUMBER */}
 
                   <h2
@@ -556,15 +531,11 @@ const Hero = () => {
                   >
                     {stat.title}
                   </p>
-
                 </button>
               );
             })}
-
           </div>
-
         </div>
-
       </div>
     </section>
   );

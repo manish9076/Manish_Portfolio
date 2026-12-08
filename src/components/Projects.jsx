@@ -14,11 +14,11 @@ const Projects = () => {
     },
 
     {
-      title: "Urban Helper",
-      image: "urban.png",
+      title: "Library Management System",
+      image: "lib.png",
       description:
-        "A service booking platform inspired by Urban Company where users can browse different services, view service details and book required services.",
-      tech: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+        "A role-based Library Management System where students can browse books, submit book requests, and track their borrowing history. Admins can manage books, approve student registrations, handle book requests, and manage book returns.",
+      tech: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
       github: "https://github.com/manish9076",
       live: "#",
     },
@@ -46,13 +46,11 @@ const Projects = () => {
       "
     >
       <div className="max-w-7xl mx-auto">
-
         {/* ================================
                 SECTION HEADING
         ================================= */}
 
         <div className="text-center mb-14">
-
           {/* Small Heading */}
           <p
             className="
@@ -127,7 +125,6 @@ const Projects = () => {
                 flex-col
               "
             >
-
               {/* ================================
                       FIXED PROJECT IMAGE
               ================================= */}
@@ -164,7 +161,6 @@ const Projects = () => {
                   flex-1
                 "
               >
-
                 {/* Project Title */}
 
                 <h3
@@ -240,7 +236,6 @@ const Projects = () => {
                     pt-7
                   "
                 >
-
                   {/* GitHub Button */}
 
                   <a
@@ -307,7 +302,6 @@ const Projects = () => {
                     <FaExternalLinkAlt size={15} />
                     Live Demo
                   </a>
-
                 </div>
               </div>
             </div>
